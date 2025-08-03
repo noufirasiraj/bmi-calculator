@@ -1,0 +1,96 @@
+.home {
+            background: linear-gradient(145deg, #ffffff 0%, #f8f9fa 100%);
+            border: 1px solid rgba(98, 0, 234, 0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: 
+                0 20px 40px rgba(0,0,0,0.1),
+                inset 0 1px 0 rgba(255,255,255,0.9);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .home::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #6200ea, #ffeb3b, #6200ea);
+        }
+
+        .home h1 {
+            color: #6200ea;
+            margin-bottom: 15px;
+            font-size: 2.5rem;
+            font-weight: 700;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+
+        .home p {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        /* Modern Form Design */
+        .bmi-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            max-width: 400px;
+            margin: 20px auto 0;
+        }
+
+        .bmi-form input {
+            padding: 15px 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 12px;
+            background: #f8f9fa;
+            box-shadow: inset 2px 2px 5px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+
+        .bmi-form input:focus {
+            outline: none;
+            background: white;
+            box-shadow: 
+                inset 2px 2px 5px rgba(0,0,0,0.1),
+                0 0 0 3px rgba(98, 0, 234, 0.1);
+        }
+
+        .bmi-form button {
+            grid-column: 1 / -1;
+            padding: 15px 10px;
+            background: linear-gradient(135deg, #6200ea 0%, #4500b3 100%);
+            color: white;
+            border: none;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(98, 0, 234, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .bmi-form button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(98, 0, 234, 0.4);
+        }
+
+        .bmi-form button:active {
+            transform: translateY(0);
+        }
+
+        .bmi-result {
+            margin-top: 25px;
+            padding: 20px;
+            background: linear-gradient(135deg, #e8f5e8 0%, #f0f8f0 100%);
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            border-left: 5px solid #4caf50;
+        }
